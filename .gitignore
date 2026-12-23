@@ -1,0 +1,27 @@
+# Swift / Xcode / Build artifacts
+.build/
+.swiftpm/
+dist/
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Local secrets & runtime state
+.visor/
+token
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Node / TypeScript
+node_modules/
+sdk/ts/dist/
+*.tsbuildinfo

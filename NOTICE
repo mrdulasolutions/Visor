@@ -1,0 +1,9 @@
+Visor
+Copyright 2026 Carolina SI / AI, a DBA of MR Dula Enterprises LLC
+
+This product includes software developed by Carolina SI / AI,
+a DBA of MR Dula Enterprises LLC.
+
+All biometric processing (head orientation, blink timing, and facial
+friction cues) runs 100% locally on-device. No video frames are stored
+or transmitted.

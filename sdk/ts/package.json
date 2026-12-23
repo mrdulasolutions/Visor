@@ -1,0 +1,14 @@
+{
+  "name": "@visor/sdk",
+  "version": "0.2.0",
+  "description": "Zero-dependency TypeScript client for the local Visor eye/head intent runtime",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
