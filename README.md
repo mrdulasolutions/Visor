@@ -169,6 +169,21 @@ Exposed tools: `visor_status`, `visor_push_targets`, `visor_clear_targets`, and 
 
 ---
 
+## Integrations
+
+Plug Visor into the tools you already run — full copy-paste recipes live in **[docs/INTEGRATIONS.md](docs/INTEGRATIONS.md)**:
+
+| Tool / Workflow | How It Connects |
+| :--- | :--- |
+| **Claude Desktop, Cursor, Claude Code, Codex, Antigravity** | Zero-dependency stdio MCP server (`mcp/visor_mcp.py`) for hands-free `visor_request_approval` |
+| **Computer-Use & Agent Frameworks** *(OpenAI, Anthropic, Gemini, LangGraph)* | Python (`sdk/python/visor_sdk.py`) or TypeScript (`sdk/ts`) client reacting to `COMMIT`, `ABORT`, and `FRICTION` |
+| **Terminal Scripts, CI & Local Hooks** | Authenticated `curl` against `http://127.0.0.1:47777` with `~/.visor/token` |
+| **Raycast, Alfred & Apple Shortcuts** | One-line shell call to `/status` or `/targets` (plus global hotkeys `⌥V`, `⌥Space`, `⌥H`) |
+| **Safari, Chrome, Slack, Xcode & Native Mac Apps** | Optional **Menu Bar → Accessibility Snap** + **Real Click on Blink** (`kAXPressAction`) |
+| **Custom Swift / macOS Apps** | Embed `VisorKit` directly via Swift Package Manager |
+
+---
+
 ## Repository Structure
 
 ```text
